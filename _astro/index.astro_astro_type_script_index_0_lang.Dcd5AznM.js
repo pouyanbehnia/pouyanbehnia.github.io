@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/home-figures.CEkL39xa.js","_astro/gsap.DRoLVGD_.js","_astro/ScrollTrigger.Bk1bqGcQ.js","_astro/DrawSVGPlugin.DpPAjmAC.js","_astro/CustomEase.DsSb__bx.js","_astro/rig.C0deXKvU.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.C_TS3VOc.js";var t=()=>e(()=>import(`./home-figures.CEkL39xa.js`),__vite__mapDeps([0,1,2,3,4,5])),n=()=>`requestIdleCallback`in window?requestIdleCallback(t,{timeout:2e3}):setTimeout(t,400);document.readyState===`complete`?n():addEventListener(`load`,n,{once:!0});
