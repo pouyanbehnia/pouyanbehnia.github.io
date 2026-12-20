@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/live.B-vhnAWZ.js","_astro/three.module.BEE0aCiY.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.C_TS3VOc.js";document.querySelectorAll(`[data-still]`).forEach(t=>{let n=new IntersectionObserver(([r])=>{r.isIntersecting&&(n.disconnect(),e(()=>import(`./live.B-vhnAWZ.js`).then(e=>e.start(t)),__vite__mapDeps([0,1])).catch(()=>t.classList.add(`is-flat`)))},{rootMargin:`400px`});n.observe(t)});
